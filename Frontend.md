@@ -16,17 +16,23 @@ The application uses a **component-based architecture**:
 
 When a user visits the application:
 1. **Homepage** displays property gallery and navigation
+
 ![home](https://raw.githubusercontent.com/manacGrace/REAL-ESTATE-AWS/refs/heads/main/REAL-ESTATE-AWS-SERVICES/wiki/pictures/home.png)
 2. **Property browsing** allows viewing all listings with search/filter
+
 ![galerie](https://raw.githubusercontent.com/manacGrace/REAL-ESTATE-AWS/refs/heads/main/REAL-ESTATE-AWS-SERVICES/wiki/pictures/galerie.png)
 3. **Map view** shows properties geographically using Mapbox GL
+
 ![map](https://raw.githubusercontent.com/manacGrace/REAL-ESTATE-AWS/refs/heads/main/REAL-ESTATE-AWS-SERVICES/wiki/pictures/map.png)
 4. **Authentication** enables user registration and login
+
 ![auth](https://raw.githubusercontent.com/manacGrace/REAL-ESTATE-AWS/refs/heads/main/REAL-ESTATE-AWS-SERVICES/wiki/pictures/auth.png)
 5. **Favorites** let users save and manage preferred properties
+
 ![liking](https://raw.githubusercontent.com/manacGrace/REAL-ESTATE-AWS/refs/heads/main/REAL-ESTATE-AWS-SERVICES/wiki/pictures/liking.png)
 ![portfolio](https://raw.githubusercontent.com/manacGrace/REAL-ESTATE-AWS/refs/heads/main/REAL-ESTATE-AWS-SERVICES/wiki/pictures/portfolio.png)
 6. **Profile** user's profile page
+
 ![profile](https://raw.githubusercontent.com/manacGrace/REAL-ESTATE-AWS/refs/heads/main/REAL-ESTATE-AWS-SERVICES/wiki/pictures/profile.png)
 
 ### API Integration
